@@ -4,12 +4,12 @@ In this wiki we collect steps that are needed to get a vanilla galaxy instance r
 
 Get galaxy
 ---
-Fork galaxy from: https://github.com/bgruening/galaxy and keep it up to date by merging from time to time upstream into your fork. 
+Fork galaxy from: https://github.com/galaxyproject/galaxy and keep it up to date by merging from time to time upstream into your fork. 
 
 * [Configure upstream](https://help.github.com/articles/configuring-a-remote-for-a-fork/) 
 * [Merge upstream](https://help.github.com/articles/syncing-a-fork/)
 
-The original owner repository is https://github.com/bgruening/galaxy.git.
+The original owner repository is https://github.com/galaxyproject/galaxy.
 
 If you want to change something in galaxy e.g. to implement a new feature, please use your own branch ([HOWTO](https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging)) and do NOT use the master branch. 
 
