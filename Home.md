@@ -1,0 +1,73 @@
+Welcome to the galaxyhowto wiki!
+
+In this wiki we collect steps that are needed to get a vanilla galaxy instance running. 
+
+Get galaxy
+---
+Fork galaxy from: https://github.com/bgruening/galaxy and keep it up to date by merging from time to time upstream into your fork. 
+
+* [Configure upstream](https://help.github.com/articles/configuring-a-remote-for-a-fork/) 
+* [Merge upstream](https://help.github.com/articles/syncing-a-fork/)
+
+The original owner repository is https://github.com/bgruening/galaxy.git.
+
+If you want to change something in galaxy e.g. to implement a new feature, please use your own branch ([HOWTO](https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging)) and do NOT use the master branch. 
+
+Galaxy tools
+---
+To implement new tools for galaxy please fork: https://github.com/bgruening/galaxytools. To test your tool on your local computer there are two ways: 
+
+1. Use it with planemo
+2. Use it with a local galaxy instance 
+
+Planemo
+---
+
+Local Galaxy instance
+---
+Start galaxy with
+> sh run.sh
+
+Configuration changes for galaxy
+---
+Rename
+> config/galaxy.ini.sample
+
+to
+
+> config/galaxy.ini
+
+All changes made in config/galaxy.ini are useable after a restart.
+
+
+Create an admin account
+---
+Register a user for your galaxy instance: 
+
+1. Start galaxy
+2. In your webbrowser go to localhost:8080.
+3. Click on 'User' --> 'Register'
+
+Change in 
+> config/galaxy.ini
+
+the line 
+
+> \#admin_users = None
+
+to
+
+> admin_users = your@mail.address,another@mail.address
+
+Activate Javascript
+---
+To activate Javascript content a result file of a tool change in
+>config/galaxy.ini
+
+the line
+
+> \#sanitize_all_html = True
+
+to 
+
+> sanitize_all_html = False
