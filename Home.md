@@ -79,5 +79,4 @@ Galaxy quits the start up with the following error:
 
 Fix it with
 
-> sudo apt-get install language-pack-en-base
-> sudo apt-get install language-pack-de-base
+> sudo apt-get install language-pack-en-base language-pack-de-base
