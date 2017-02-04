@@ -71,3 +71,13 @@ the line
 to 
 
 > sanitize_all_html = False
+
+Missing locals
+---
+Galaxy quits the start up with the following error:
+> locale.Error: unsupported locale setting
+
+Fix it with
+
+> sudo apt-get install language-pack-en-base
+> sudo apt-get install language-pack-de-base
