@@ -25,7 +25,7 @@ Planemo
 
 Planemo can be configured to resolve the dependencies with conda. However, this can cause conflicts with your conda installation. To solve this I propose the following:
 
-0. Delete ```~/.planemo``` if it exists from any past planemo installation.
+0. Delete ```~/.planemo``` if it exists from any previous planemo installation.
 1. Install planemo with pip ```pip install planemo```
 2. Run planemo conda_init: ```planemo conda_init --conda_prefix /new/path/not/in/conda/env```
 3. planemo conda_install: ```planemo conda_install . --conda_prefix /new/path/not/in/conda/env --conda_exec /new/path/not/in/conda/env/bin/conda```
