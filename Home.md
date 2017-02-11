@@ -23,6 +23,14 @@ To implement new tools for galaxy please fork: https://github.com/bgruening/gala
 Planemo
 ---
 
+Planemo can be configured to resolve the dependencies with conda. However, this can cause conflicts with your conda installation. To solve this I propose the following:
+
+1. Install planemo with pip
+2. Run planemo conda_init: ```planemo conda_init --conda_prefix /new/path/not/in/conda/env```
+3. planemo conda_install: ```planemo conda_install . --conda_prefix /new/path/not/in/conda/env --conda_exec /new/path/not/in/conda/env/bin/conda```
+4. Run test: ```planemo test --install_galaxy --conda_prefix /new/path/not/in/conda/env --conda_exec /new/path/not/in/conda/env/bin/conda --conda_dependency_resolution .```
+5. To keep all output of your tools: ```planemo test --install_galaxy --no_cleanup --conda_prefix /home/joachim/conda_planemo --conda_exec /home/joachim/conda_planemo/bin/conda --conda_dependency_resolution .```
+
 Local Galaxy instance
 ---
 Start galaxy with
