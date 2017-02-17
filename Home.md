@@ -30,7 +30,7 @@ Planemo can be configured to resolve the dependencies with conda. However, this 
 2. Run planemo conda_init: ```planemo conda_init --conda_prefix /new/path/not/in/conda/env```
 3. planemo conda_install: ```planemo conda_install . --conda_prefix /new/path/not/in/conda/env --conda_exec /new/path/not/in/conda/env/bin/conda```
 4. Run test: ```planemo test --install_galaxy --conda_prefix /new/path/not/in/conda/env --conda_exec /new/path/not/in/conda/env/bin/conda --conda_dependency_resolution .```
-5. To keep all output of your tools: ```planemo test --install_galaxy --no_cleanup --conda_prefix /home/joachim/conda_planemo --conda_exec /home/joachim/conda_planemo/bin/conda --conda_dependency_resolution .```
+5. To keep all output of your tools: ```planemo test --install_galaxy --no_cleanup --conda_prefix /home/joachim/conda_planemo --conda_exec /home/joachim/conda_planemo/bin/conda --conda_dependency_resolution --job_output_files . .```
 
 Local Galaxy instance
 ---
