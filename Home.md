@@ -70,7 +70,7 @@ to
 
 Activate Javascript
 ---
-To activate Javascript content a result file of a tool change in
+To activate Javascript content in a result file of a tool change in the file
 >config/galaxy.ini
 
 the line
